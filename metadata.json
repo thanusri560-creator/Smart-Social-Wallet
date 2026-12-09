@@ -1,0 +1,6 @@
+{
+  "name": "Smart Social Wallet",
+  "description": "Manage, Split & Grow Together — AI + Blockchain wallet for Gen Z to manage money socially and smartly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
