@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/features", "destination": "/features.html" },
+    { "source": "/split-bill", "destination": "/split-bill.html" },
+    { "source": "/expense-tracker", "destination": "/expense-tracker.html" },
+    { "source": "/ai-assistant", "destination": "/ai-assistant.html" },
+    { "source": "/rewards", "destination": "/rewards.html" },
+    { "source": "/games", "destination": "/games.html" },
+    { "source": "/media", "destination": "/media.html" },
+    { "source": "/notifications", "destination": "/notifications.html" },
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/login", "destination": "/login.html" }
+  ]
+}

@@ -7,9 +7,12 @@ import { fileURLToPath } from 'node:url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const pagesDir = path.join(__dirname, 'src', 'pages');
-const stylesDir = path.join(__dirname, 'src', 'styles');
-const compiledScriptsDir = path.join(__dirname, 'dist', 'js');
+const distDir = path.join(__dirname, 'dist');
+const useDist = fs.existsSync(path.join(distDir, 'index.html'));
+
+const pagesDir = useDist ? distDir : path.join(__dirname, 'src', 'pages');
+const stylesDir = useDist ? path.join(distDir, 'css') : path.join(__dirname, 'src', 'styles');
+const compiledScriptsDir = path.join(distDir, 'js');
 
 const allowedHtmlFiles = new Set<string>(
   fs.readdirSync(pagesDir).filter((file) => file.endsWith('.html'))
